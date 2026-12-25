@@ -37,6 +37,43 @@ const ICONS = {
       <line x1="100" y1="30" x2="100" y2="230" stroke="#f1f2f5" stroke-width="12" stroke-linecap="square" />
     </svg>
   `,
+  primes: `
+    <svg viewBox="0 0 200 150" fill="none" role="img" aria-label="Prime Studio polar galaxy emblem" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#f1f2f5" stroke-width="1.4" opacity="0.14">
+        <circle cx="100" cy="75" r="22" />
+        <circle cx="100" cy="75" r="42" stroke-dasharray="4 4" />
+        <circle cx="100" cy="75" r="62" />
+        <line x1="28" y1="75" x2="172" y2="75" />
+        <line x1="100" y1="12" x2="100" y2="138" />
+      </g>
+      <path d="M100 75 C112 66 122 72 118 86 C112 102 86 105 76 90 C63 70 76 42 102 36 C132 30 156 54 152 86" stroke="#f1f2f5" stroke-width="2.2" stroke-linecap="round" opacity="0.45" />
+      <circle cx="100" cy="75" r="4.5" fill="#e06a45" />
+      <circle cx="117" cy="64" r="3.5" fill="#f1f2f5" />
+      <circle cx="118" cy="86" r="4" fill="#e06a45" />
+      <circle cx="88" cy="98" r="3.5" fill="#f1f2f5" />
+      <circle cx="71" cy="74" r="4" fill="#f1f2f5" />
+      <circle cx="82" cy="46" r="4.5" fill="#e06a45" />
+      <circle cx="115" cy="36" r="3.5" fill="#f1f2f5" />
+      <circle cx="145" cy="54" r="4.5" fill="#e06a45" />
+      <circle cx="152" cy="86" r="4" fill="#f1f2f5" />
+      <circle cx="132" cy="118" r="3.5" fill="#f1f2f5" />
+      <circle cx="64" cy="112" r="4" fill="#e06a45" />
+    </svg>
+  `,
+  play: `
+    <svg viewBox="0 0 200 150" fill="none" role="img" aria-label="KillerGeeks Play arcade and dungeon quest emblem" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#f1f2f5" stroke-width="1.5" opacity="0.14">
+        <path d="M100 22L168 58L100 94L32 58Z" />
+        <path d="M66 40L134 76" />
+        <path d="M134 40L66 76" />
+      </g>
+      <path d="M56 72L84 57L100 66L122 54L144 65" stroke="#f1f2f5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+      <circle cx="56" cy="72" r="5" fill="#34b37e" />
+      <polygon points="92,98 116,112 92,126" fill="#e06a45" />
+      <rect x="78" y="90" width="44" height="44" rx="9" stroke="#f1f2f5" stroke-width="2" opacity="0.4" />
+      <polygon points="144,56 151,65 144,74 137,65" fill="#e06a45" />
+    </svg>
+  `,
   terminal: `
     <svg viewBox="0 0 120 88" fill="none" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
       <rect x="6" y="6" width="108" height="76" rx="8" stroke="#343b4d" stroke-width="2" />

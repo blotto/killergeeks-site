@@ -9,5 +9,27 @@
     "description": "Interactive 13th-century Cistercian numeral cipher — build & decode glyphs, run live clocks, and export SVGs, favicons, badges, and Web Components.",
     "tags": ["Interactive", "SVG & Widgets", "Cipher"],
     "icon": "cistercian"
+  },
+  {
+    "id": "prime-studio",
+    "index": "02",
+    "name": "Prime Studio",
+    "subdomain": "primes.killergeeks.com",
+    "url": "https://primes.killergeeks.com",
+    "status": "live",
+    "description": "Interactive observatory of prime numbers — explore 3D polar galaxies, prime walks, Goldbach comets, acoustic prime rhythms, factorization organisms, and DIY build guides.",
+    "tags": ["Number Theory", "3D Visuals", "Audio & Builds"],
+    "icon": "primes"
+  },
+  {
+    "id": "killergeeks-play",
+    "index": "03",
+    "name": "KillerGeeks Play",
+    "subdomain": "play.killergeeks.com",
+    "url": "https://play.killergeeks.com",
+    "status": "live",
+    "description": "Zero-sign-in browser arcade & math games — starting with Prime Quest (/quest), a deterministic roguelike carved directly from prime walks with 3D POV, Hero Skills, and QR Save Passes.",
+    "tags": ["Arcade", "Roguelike", "Zero-RNG"],
+    "icon": "play"
   }
 ]
